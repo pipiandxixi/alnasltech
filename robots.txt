@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /output/
+
+Sitemap: https://alnasltech.com/sitemap.xml
