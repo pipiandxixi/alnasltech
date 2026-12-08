@@ -88,7 +88,7 @@ class Document(HTMLParser):
 
 
 def main():
-    paths = [ROOT / "index.html", ROOT / "404.html", *sorted((ROOT / "diskprune").rglob("*.html"))]
+    paths = [ROOT / "index.html", ROOT / "404.html", *sorted((ROOT / "diskprune").rglob("*.html")), *sorted((ROOT / "captionaid").rglob("*.html"))]
     documents = {path.resolve(): Document(path) for path in paths}
     errors = []
     links = 0
