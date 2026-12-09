@@ -219,3 +219,12 @@ button, summary { cursor: pointer; }
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition: none !important; }
 }
+
+
+/* CaptionAid: preview video and screenshots in one row that scrolls sideways */
+.screens-section { padding: 6px 0 24px; }
+.screens { display: flex; gap: 20px; overflow-x: auto; padding: 8px 2px 18px; scroll-snap-type: x proximity; -webkit-overflow-scrolling: touch; }
+.screens:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+.screens figure { flex: 0 0 clamp(190px, 21vw, 250px); scroll-snap-align: start; margin: 0; }
+.screens img, .screens video { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: 22px; background: var(--surface); }
+.screens figcaption { margin-top: 10px; color: var(--muted); font-size: 12px; line-height: 1.5; }
